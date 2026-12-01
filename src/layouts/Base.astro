@@ -2,7 +2,6 @@
 import '../styles/global.css';
 import { ClientRouter } from 'astro:transitions';
 import PostHog from '../components/PostHog.astro';
-import TrackPlayer from '../components/TrackPlayer.astro';
 
 interface Props {
   title: string;
@@ -74,7 +73,6 @@ const current = (href: string) => (href === '/' ? path === '/' || path.startsWit
     <a class="mono" href="/tracks/">Track of the week</a>
   </div>
 </footer>
-    <TrackPlayer />
     <script is:inline src="/scripts/strukt.js" defer></script>
   </body>
 </html>
