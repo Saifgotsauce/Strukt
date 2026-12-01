@@ -1,6 +1,6 @@
 ---
-title: "“Your label wouldn't expect you to write an album in 5 days”"
-description: "Punkster93 programs light shows for touring artists the way musicians make records. We asked them how a show gets written, how they call it live and what it costs."
+title: "The lighting programmer who writes shows like albums"
+description: "Punkster93 programs touring light shows like records. “Your label wouldn't expect you to write and finish an entire album in 5 days, from scratch,” they told us."
 pubDate: 2026-12-01
 category: "Craft"
 tags: ["lighting programmer", "lighting director", "follow spot", "grandMA3", "timecode", "touring", "interview", "r/lightingdesign"]
